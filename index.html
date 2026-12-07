@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061126">
+<meta name="description" content="Shanto Islam — personal portfolio and digital services.">
+<title>Shanto Islam | Midnight Glass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#050d20;--blue:#0a1d3e;--ice:#dcecff;--muted:#a9bddb;--cyan:#59d8ff;--violet:#8d8cff;--glass:rgba(18,43,82,.48);--line:rgba(157,195,255,.24)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ice);font-family:"DM Sans",sans-serif;background:radial-gradient(ellipse at 50% 5%,#173d70 0%,#0a1d3e 31%,#050d20 75%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:radial-gradient(2px 2px at 20% 30%,#fff 40%,transparent 60%),radial-gradient(1px 1px at 70% 20%,#b9e8ff 40%,transparent 60%),radial-gradient(2px 2px at 80% 65%,#fff 40%,transparent 60%),radial-gradient(1px 1px at 35% 75%,#b9e8ff 40%,transparent 60%);background-size:260px 260px,330px 330px,390px 390px,300px 300px}
+.ambient{position:fixed;border-radius:50%;filter:blur(75px);opacity:.22;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}.a1{width:300px;height:300px;background:#168fff;top:8%;left:-180px}.a2{width:270px;height:270px;background:#625bff;right:-160px;top:48%;animation-delay:-6s}
+@keyframes drift{to{transform:translate(65px,45px) scale(1.12)}}
+.shell{width:min(100% - 30px,780px);margin:auto;position:relative}
+header{height:68px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:800 12px Manrope,sans-serif;letter-spacing:.2em;color:#d5e7ff}.brand span{color:var(--cyan)}
+.status{font-size:10px;color:#c4d9f7;border:1px solid rgba(111,210,255,.28);background:rgba(7,22,49,.48);padding:8px 12px;border-radius:30px;backdrop-filter:blur(12px)}
+.status i{display:inline-block;width:7px;height:7px;background:#66e6ba;border-radius:50%;margin-right:7px;box-shadow:0 0 10px #66e6ba}
+.hero{text-align:center;padding:38px 0 26px}
+.portrait-wrap{width:164px;height:164px;margin:0 auto 23px;padding:5px;border-radius:50%;position:relative;background:conic-gradient(from 0deg,#7ccaff,#fff,#559cff,#9a9aff,#7ccaff);box-shadow:0 0 22px #4c9fff88,0 0 65px #246bdb55;animation:ringPulse 4s ease-in-out infinite}
+.portrait-wrap:before{content:"";position:absolute;inset:-9px;border:1px solid #8bcaff66;border-radius:50%;animation:orbit 18s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes ringPulse{50%{box-shadow:0 0 32px #4c9fffaa,0 0 80px #246bdb66}}
+.portrait{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;object-position:center 34%;border:3px solid #0b1a35}
+.eyebrow{font:700 10px Manrope,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#8bdcff;margin-bottom:12px}
+h1{font:800 clamp(37px,8vw,59px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:0;color:#f4f8ff;text-shadow:0 4px 30px #76baff35}
+h1 span{background:linear-gradient(90deg,#fff,#77d8ff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.role{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#b9d2f3;margin:12px 0 0}
+.tagline{font-size:13px;color:#c3d4ed;margin:17px 0 0}.tagline b{color:#80d8ff;font-weight:500}
+.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:27px 0 0}
+.socials a{width:43px;height:43px;display:grid;place-items:center;border:1px solid #8ebcff66;border-radius:50%;background:linear-gradient(145deg,#173b6eaa,#08172fbb);box-shadow:inset 0 1px 0 #ffffff22,0 5px 18px #0005;color:#c6eaff;text-decoration:none;transition:.25s;backdrop-filter:blur(10px)}
+.socials a:hover{transform:translateY(-5px) scale(1.05);border-color:#8fe2ff;box-shadow:0 0 20px #48baff88}
+.socials svg{width:19px;height:19px;fill:currentColor}
+.section{padding:34px 0 10px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}
+.kicker{font:700 9px Manrope,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#7fd8ff;margin-bottom:7px}
+h2{font:700 25px Manrope,sans-serif;margin:0;letter-spacing:-.035em}.hint{font-size:10px;color:#94afd3}
+.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.service{min-height:104px;padding:15px 10px 13px;text-align:center;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(37,76,132,.48),rgba(9,26,57,.56));box-shadow:inset 0 1px 0 #ffffff16,0 10px 25px #0003;backdrop-filter:blur(15px);transition:transform .25s,border-color .25s,box-shadow .25s;opacity:0;transform:translateY(15px)}
+.service.show{opacity:1;transform:none}.service:hover{transform:translateY(-5px);border-color:#82d9ff99;box-shadow:0 12px 30px #00112caa,0 0 20px #4a9dff22}
+.icon{width:32px;height:32px;margin:0 auto 9px;border-radius:11px;display:grid;place-items:center;color:#8bdcff;background:linear-gradient(145deg,#24558c88,#10274d88);border:1px solid #8ccaff44}
+.icon svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.service h3{font-size:11px;line-height:1.35;margin:0 0 4px;font-weight:700}.service p{font-size:9px;line-height:1.4;color:#9eb8dc;margin:0}
+.contact{margin:34px 0 42px;text-align:center;padding:24px 16px;border:1px solid #8cbfff55;border-radius:22px;background:linear-gradient(135deg,rgba(31,75,132,.48),rgba(8,25,55,.65));box-shadow:inset 0 1px 0 #ffffff20,0 15px 35px #0004;backdrop-filter:blur(18px);position:relative;overflow:hidden}
+.contact:before{content:"";position:absolute;width:170px;height:170px;border:1px solid #a6d7ff22;border-radius:50%;right:-85px;top:-105px;box-shadow:0 0 0 20px #a6d7ff09,0 0 0 40px #a6d7ff06}
+.contact h2{font-size:23px}.contact p{font-size:12px;color:#b2c8e7;margin:9px 0 18px;line-height:1.65}
+.cta{display:inline-flex;align-items:center;gap:10px;padding:12px 19px;border-radius:30px;text-decoration:none;color:#07162b;background:linear-gradient(100deg,#e4f5ff,#7fdcff);font-size:12px;font-weight:800;box-shadow:0 7px 24px #54bfff44;transition:.2s}
+.cta:hover{transform:translateY(-3px);box-shadow:0 10px 30px #54bfff77}
+footer{text-align:center;padding:0 0 25px;color:#7895bd;font-size:10px;letter-spacing:.1em}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:560px){.shell{width:min(100% - 26px,780px)}header{height:60px}.hero{padding:31px 0 20px}.portrait-wrap{width:148px;height:148px}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.service{min-height:98px}.section{padding-top:29px}.hint{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal,.service{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<main class="shell">
+<header><div class="brand">SHANTO <span>/</span> DIGITAL</div><div class="status"><i></i>Available for projects</div></header>
+<section class="hero">
+  <div class="portrait-wrap"><img class="portrait" src="assets/profile.jpg" alt="Shanto Islam"></div>
+  <div class="eyebrow">Personal Portfolio</div>
+  <h1>Shanto <span>Islam</span></h1>
+  <div class="role">Social Expert</div>
+  <p class="tagline">“Dream Big, <b>Work Hard</b>” 🚀</p>
+  <nav class="socials" aria-label="Social media links">
+    <a href="https://www.facebook.com/shantovaiyaaa" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8z"/></svg></a>
+    <a href="https://www.instagram.com/_shanto.islam_?dmpr=bGdobHUydnVldTJv" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zm4.5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a>
+    <a href="https://wa.me/8801893766404" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.5 11a11.7 11.7 0 0 0-3-7.5zM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21zm5.4-7.3c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.2-.8.9-1 1.1-.4.2-.7.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.7-.9-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3 2 3.1 4.9 4.3c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3s.2-1.2.2-1.3-.2-.2-.5-.4z"/></svg></a>
+    <a href="https://t.me/itsmeyourbrother" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.8 4.2 18.5 20c-.2 1.1-.8 1.4-1.7.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.4 14l-4.6-1.4c-1-.3-1-1 .2-1.5L20 4.3c.8-.3 1.5.2 1.8-.1z"/></svg></a>
+    <a href="https://www.tiktok.com/@shantovaiyaaa?_r=1&_t=ZS-9C1CAnrzv2C" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.6 7.1a6.8 6.8 0 0 1-4.2-1.5v8.1a6.1 6.1 0 1 1-5.3-6.1v3.3a2.9 2.9 0 1 0 2 2.8V2h3.3c.2 2 1.8 3.7 4.2 3.9z"/></svg></a>
+  </nav>
+</section>
+<section class="section reveal">
+ <div class="section-head"><div><div class="kicker">What I can help with</div><h2>My Services</h2></div><div class="hint">Explore my services ✦</div></div>
+ <div class="service-grid">
+  <article class="service"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6zM9 12l2 2 4-4"/></svg></div><h3>Cybersecurity Support</h3><p>Authorized digital assistance</p></article>
+  <article class="service"><div class="icon"><svg viewBox="0 0 24 24"><path d="M15 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM19 8v6m-3-3h6"/></svg></div><h3>Facebook Account Support</h3><p>Official recovery guidance</p></article>
+  <article class="service"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM7 14l3-3 2 2 5-5M7 7h.01"/></svg></div><h3>Social Media Ads</h3><p>Creative ads & campaigns</p></article>
+  <article class="service"><div class="icon"><svg viewBox="0 0 24 24"><path d="m8 17-5-5 5-5m8 10 5-5-5-5m-2-9-4 24"/></svg></div><h3>Website Development</h3><p>Websites & landing pages</p></article>
+  <article class="service"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Apple Account Assistance</h3><p>Setup & troubleshooting</p></article>
+  <article class="service"><div class="icon"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></div><h3>Mobile Device Support</h3><p>Authorized owner support</p></article>
+ </div>
+</section>
+<section class="contact reveal"><div class="kicker">Let's connect</div><h2>Let's create something great.</h2><p>Have a question or need a digital service?<br>Send me a message anytime.</p><a class="cta" href="https://wa.me/8801893766404" target="_blank" rel="noopener">✈ &nbsp; Contact Me &nbsp; ›</a></section>
+<footer>✦ &nbsp; THANKS FOR VISITING &nbsp; ♡<br><br>© <span id="year"></span> SHANTO ISLAM</footer>
+</main>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal,.service").forEach(el=>io.observe(el));
+</script>
+</body></html>
